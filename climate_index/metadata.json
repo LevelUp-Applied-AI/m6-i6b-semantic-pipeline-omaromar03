@@ -1,0 +1,6 @@
+{
+  "n_documents": 134,
+  "embedding_dim": 768,
+  "n_entities": 1205,
+  "spacy_model": "en_core_web_sm"
+}
