@@ -1,0 +1,1206 @@
+text_index,entity_text,entity_label
+0,IPCC,ORG
+0,Sixth Assessment Report,EVENT
+0,March 2023,DATE
+0,1.5 degrees,QUANTITY
+0,2030,DATE
+0,Antonio Guterres,PERSON
+0,COP,ORG
+1,Dubai,GPE
+1,190,CARDINAL
+1,The United Arab Emirates,GPE
+1,two weeks,DATE
+1,2030,DATE
+2,The World Bank,ORG
+2,$12.5 billion,MONEY
+2,June 2024,DATE
+2,Sub-Saharan Africa,ORG
+2,South Asia,LOC
+2,World Bank,ORG
+2,Ajay Banga,PERSON
+3,Jordan,GPE
+3,National Climate Change Policy,ORG
+3,2022,DATE
+3,31%,PERCENT
+3,2030,DATE
+3,The Ministry of Environment,ORG
+3,UNDP,ORG
+3,the European Union,ORG
+4,UNFCCC,ORG
+4,Simon Stiell,PERSON
+4,the Bonn Climate Change Conference,ORG
+4,June 2024,DATE
+4,the Paris Agreement,EVENT
+4,February 2025,DATE
+5,The European Union's,ORG
+5,Carbon Border Adjustment Mechanism,ORG
+5,October 2023,DATE
+5,EU,ORG
+5,January 2026,DATE
+6,September 2023,DATE
+6,the United Nations General Assembly,ORG
+6,the Climate Ambition Summit,ORG
+6,New York,GPE
+6,the Paris Agreement,EVENT
+7,FAO,ORG
+7,State of Food and Agriculture 2023,ORG
+7,735 million,CARDINAL
+7,2022,DATE
+7,FAO,ORG
+7,Qu Dongyu,PERSON
+7,$4 billion,MONEY
+7,annual,DATE
+8,The Green Climate Fund,ORG
+8,$1.2 billion,MONEY
+8,October 2023,DATE
+8,Songdo,GPE
+8,South Korea,GPE
+8,$150 million,MONEY
+8,Bangladesh,GPE
+8,$90 million,MONEY
+8,the Congo Basin,LOC
+8,$45 million,MONEY
+8,Jordan,GPE
+8,$12 billion,MONEY
+9,China,GPE
+9,Change Xie Zhenhua,PERSON
+9,US,GPE
+9,John Kerry,PERSON
+9,Sunnylands,GPE
+9,California,GPE
+9,November 2023,DATE
+9,the Paris Agreement,EVENT
+10,NASA,ORG
+10,Goddard Institute for Space Studies,ORG
+10,2023,DATE
+10,the warmest year,DATE
+10,1.48 degrees Celsius,QUANTITY
+10,1850-1900,DATE
+10,El Nino,GPE
+10,mid-2023,DATE
+10,Southern Europe,LOC
+10,North Africa,GPE
+10,the Middle East,LOC
+10,July 2023,DATE
+10,the hottest month,DATE
+11,Science,GPE
+11,January 2024,DATE
+11,the Greenland Ice Sheet,ORG
+11,approximately 270 billion tonnes,QUANTITY
+11,between 2006 and 2022,DATE
+11,GRACE,ORG
+11,GRACE-FO,ORG
+11,approximately 0.7 millimeters,QUANTITY
+11,2010,DATE
+12,Arctic,LOC
+12,sixth,ORDINAL
+12,September 2023,DATE
+12,the National Snow and Ice Data Center,ORG
+12,Boulder,GPE
+12,Colorado,GPE
+12,15,CARDINAL
+12,Arctic sea,LOC
+12,the last 15 years,DATE
+13,the Great Barrier Reef Foundation,FAC
+13,fourth,ORDINAL
+13,seven years,DATE
+13,March 2024,DATE
+13,2 degrees,QUANTITY
+13,14 consecutive days,DATE
+13,75%,PERCENT
+13,"over 1,500",CARDINAL
+13,400,CARDINAL
+14,the Max Planck Institute for Meteorology,ORG
+14,Nature Geoscience,WORK_OF_ART
+14,the Atlantic Meridional Overturning Circulation,ORG
+14,approximately 15%,PERCENT
+14,1950,DATE
+14,AMOC,ORG
+14,the North Atlantic,LOC
+14,Northern Europe,LOC
+14,US,GPE
+14,East Coast,LOC
+15,Atmospheric CO2,PERSON
+15,the Mauna Loa Observatory,FAC
+15,Hawaii,GPE
+15,424.0,CARDINAL
+15,May 2024,DATE
+15,NOAA,ORG
+15,2.8,CARDINAL
+15,the previous year,DATE
+15,1958,DATE
+15,approximately 50%,PERCENT
+15,280,CARDINAL
+16,the University of Leeds,ORG
+16,227 billion tonnes,QUANTITY
+16,2000-2009,DATE
+16,298 billion tonnes,QUANTITY
+16,2010-2019,DATE
+16,Geophysical Research Letters,ORG
+16,"217,175",CARDINAL
+16,Himalayan,NORP
+16,the early 2000s,DATE
+16,1.9 billion,CARDINAL
+17,The World Meteorological Organization,ORG
+17,4.5 millimeters,QUANTITY
+17,2023,DATE
+17,annual,DATE
+17,1993,DATE
+17,approximately 40%,PERCENT
+17,WMO,ORG
+17,Celeste Saulo,PERSON
+17,decades,DATE
+18,the National Academy of Sciences,ORG
+18,Siberia,LOC
+18,Alaska,GPE
+18,approximately 600 million tonnes,QUANTITY
+18,CO2,PRODUCT
+18,2022,DATE
+18,80,CARDINAL
+18,20-year,DATE
+18,"roughly 1,500 billion tonnes",QUANTITY
+19,the Potsdam Institute for Climate Impact Research,ORG
+19,1.5 degree,QUANTITY
+19,five,CARDINAL
+19,the Greenland Ice Sheet,ORG
+19,the West Antarctic Ice Sheet,LOC
+19,the Atlantic Meridional Overturning Circulation,ORG
+19,Science,GPE
+19,September 2023,DATE
+20,The European Space Agency's,ORG
+20,Copernicus Climate Change Service,ORG
+20,September 2023,DATE
+20,1.75 degrees,QUANTITY
+20,0.5 degrees,QUANTITY
+20,El Nino,GPE
+20,Saharan,GPE
+20,Antarctic sea,LOC
+20,Copernicus,ORG
+20,Carlo Buontempo,PERSON
+21,30%,PERCENT
+21,1800,DATE
+21,CO2,PRODUCT
+21,Annual Review of Marine Science,ORG
+21,8.1,CARDINAL
+21,8.2,CARDINAL
+21,the Southern Ocean,LOC
+21,Arctic,LOC
+22,The Dead Sea,LOC
+22,approximately one-third,CARDINAL
+22,1960,DATE
+22,more than 1 meter,QUANTITY
+22,the Jordan River,LOC
+22,"7,000",CARDINAL
+22,Jordan,GPE
+22,the West Bank,GPE
+23,Mediterranean,LOC
+23,the summer of 2023,DATE
+23,"400,000",CARDINAL
+23,Greece,GPE
+23,Turkey,GPE
+23,Algeria,GPE
+23,Tunisia,GPE
+23,48 degrees,QUANTITY
+23,Sicily,GPE
+23,European,NORP
+23,"20,000",CARDINAL
+23,an estimated $3.5 billion,MONEY
+23,Mediterranean,LOC
+23,40 days,DATE
+23,the 1980s,DATE
+24,Pacific Island,LOC
+24,Tuvalu,GPE
+24,Kiribati,GPE
+24,up to 50%,PERCENT
+24,the Marshall Islands',GPE
+24,2100,CARDINAL
+24,just 2 meters,QUANTITY
+24,2023,DATE
+24,Tuvalu,ORG
+24,Australia,GPE
+24,up to 280,CARDINAL
+25,Flash,PERSON
+25,Derna,GPE
+25,Libya,GPE
+25,September 2023,DATE
+25,"over 11,000",CARDINAL
+25,"40,000",CARDINAL
+25,Storm Daniel,ORG
+25,two,CARDINAL
+25,414 millimeters,QUANTITY
+25,24 hours,TIME
+25,annual,DATE
+25,270,CARDINAL
+25,50,CARDINAL
+25,50%,PERCENT
+26,Jordan,GPE
+26,approximately 80 cubic meters,QUANTITY
+26,500 cubic meters,QUANTITY
+26,the Jordan Valley,LOC
+27,25%,PERCENT
+27,2000,DATE
+27,the African Union's Climate Research Centre,ORG
+27,Mediterranean,LOC
+27,Southern Europe,LOC
+27,up to 30%,PERCENT
+27,March 2024,DATE
+27,Scandinavia,LOC
+28,Amman,GPE
+28,2023,DATE
+28,40 degrees,QUANTITY
+28,18 separate days,DATE
+28,August,DATE
+28,The Jordanian Department of Meteorology,ORG
+28,summer,DATE
+28,2.1 degrees,QUANTITY
+28,1970,DATE
+28,35%,PERCENT
+28,2018-2022,DATE
+29,The IPCC Working Group II,ORG
+29,21%,PERCENT
+29,1961,DATE
+29,South Asia,LOC
+29,Sub-Saharan Africa,ORG
+29,10-25%,PERCENT
+29,2 degrees,QUANTITY
+29,3.3 to 3.6 billion,QUANTITY
+30,Hurricane Otis,EVENT
+30,Acapulco,GPE
+30,Mexico,GPE
+30,"October 25, 2023",DATE
+30,270 kilometers per hour,QUANTITY
+30,Category 5,LAW
+30,just 12 hours,TIME
+30,the Eastern Pacific,LOC
+30,over $16 billion,MONEY
+30,at least 52,CARDINAL
+31,Sahel,PERSON
+31,Africa,LOC
+31,a decade,DATE
+31,2023,DATE
+31,45 million,CARDINAL
+31,Burkina Faso,GPE
+31,Mali,PERSON
+31,Niger,PERSON
+31,Chad,GPE
+31,The World Food Programme,ORG
+31,12 million,CARDINAL
+31,millions,CARDINAL
+32,Himalayas,FAC
+32,10,CARDINAL
+32,1990,DATE
+32,October 2023,DATE
+32,GLOF,ORG
+32,Sikkim,GPE
+32,India,GPE
+32,Teesta III,PERSON
+32,over 40,CARDINAL
+32,23 billion dollar,MONEY
+32,less than a year,DATE
+32,"over 5,000",CARDINAL
+32,Hindu,NORP
+32,Kush Himalaya,PERSON
+33,approximately 500 million,CARDINAL
+33,70-90%,PERCENT
+33,1.5 degrees,QUANTITY
+33,2 degrees,QUANTITY
+33,$375 billion,MONEY
+33,Caribbean,LOC
+33,50%,PERCENT
+33,1970,DATE
+34,Jordan,GPE
+34,Disi Water Conveyance Project,ORG
+34,2013,DATE
+34,$990 million,MONEY
+34,100 million cubic meters,QUANTITY
+34,annually,DATE
+34,Disi,NORP
+34,Amman,GPE
+34,Aqaba,GPE
+34,50 years,DATE
+35,The Kingdom of Jordan,GPE
+35,200-megawatt,QUANTITY
+35,Mafraq,GPE
+35,January 2024,DATE
+35,"2,400 megawatts",QUANTITY
+35,Jordan,PERSON
+35,50%,PERCENT
+35,2030,DATE
+35,29%,PERCENT
+35,2023,DATE
+35,Mafraq,GPE
+35,the European Bank for Reconstruction and Development,ORG
+35,"approximately 110,000",CARDINAL
+36,Singapore,GPE
+36,$72 billion,MONEY
+36,100 years,DATE
+36,up to 4 meters,QUANTITY
+36,The Tuas Nexus,ORG
+36,2025,DATE
+37,UNEP,ORG
+37,Adaptation Gap Report,ORG
+37,2023,DATE
+37,10 to 18,CARDINAL
+37,annual,DATE
+37,215,MONEY
+37,$387 billion,MONEY
+37,Only $21 billion,MONEY
+37,2021,DATE
+38,Netherlands,GPE
+38,River,LOC
+38,2019,DATE
+38,2.3 billion,CARDINAL
+38,34,CARDINAL
+38,"the Rhine, Meuse",ORG
+38,Europe,LOC
+39,Kenya,GPE
+39,Great Green Wall,FAC
+39,over 15 million,CARDINAL
+39,400-kilometer,QUANTITY
+39,2020,DATE
+39,"12,000",CARDINAL
+39,"5,000",CARDINAL
+39,FAO,ORG
+39,the World Bank,ORG
+40,Bangladesh,GPE
+40,1972,DATE
+40,Red Cross,ORG
+40,over 99%,PERCENT
+40,"76,000",CARDINAL
+40,"4,000",CARDINAL
+40,35 million,CARDINAL
+40,12,MONEY
+40,annual,DATE
+40,one,CARDINAL
+41,Abu Dhabi's,ORG
+41,Masdar City,GPE
+41,15 to,CARDINAL
+41,20 degrees,QUANTITY
+41,10-megawatt,QUANTITY
+41,2024,DATE
+41,Masdar City,GPE
+41,"6,000",CARDINAL
+41,600,CARDINAL
+41,the International Renewable Energy Agency,ORG
+42,Amman,GPE
+42,Climate Action Plan,LAW
+42,2021,DATE
+42,40%,PERCENT
+42,2030,DATE
+42,"300,000",CARDINAL
+42,daily,DATE
+42,"25,000",CARDINAL
+43,Israel,GPE
+43,2025,DATE
+43,200 million cubic meters,QUANTITY
+43,annually,DATE
+43,0.40,MONEY
+43,Israel,GPE
+43,80%,PERCENT
+44,Costa Rica,GPE
+44,99.5%,PERCENT
+44,2023,DATE
+44,98%,PERCENT
+44,nine consecutive years,DATE
+44,Costa Rica's,GPE
+44,National Decarbonization Plan,ORG
+44,2050,DATE
+44,"60,000",CARDINAL
+44,2025,DATE
+45,The African Development Bank's,ORG
+45,10,CARDINAL
+45,11,CARDINAL
+45,Sahel,PRODUCT
+45,2030,DATE
+45,250 million,CARDINAL
+45,2024,DATE
+45,3.2,CARDINAL
+45,rural health clinics,ORG
+45,"15,000",CARDINAL
+46,India,GPE
+46,Nationally Determined Contribution,ORG
+46,50%,PERCENT
+46,2030,DATE
+46,45%,PERCENT
+46,2005,DATE
+46,Narendra Modi,PERSON
+46,Glasgow,GPE
+46,November 2021,DATE
+46,2070,DATE
+47,COP27,GPE
+47,Sharm el-Sheikh,GPE
+47,$792 million,MONEY
+47,Germany,GPE
+47,UAE,ORG
+47,$100 million,MONEY
+47,United Kingdom,GPE
+47,$75 million,MONEY
+47,the estimated $400 billion,MONEY
+47,annual,DATE
+48,Brazil,GPE
+48,Ministry of Environment and Climate Change,ORG
+48,August 2023,DATE
+48,Amazon,ORG
+48,48%,PERCENT
+48,the first seven months,DATE
+48,Lula da Silva,PERSON
+48,2022,DATE
+48,IBAMA,ORG
+48,the Amazon Fund,ORG
+48,$500 million,MONEY
+48,Norway,GPE
+48,Germany,GPE
+49,The International Energy Agency's,ORG
+49,Net Zero,ORG
+49,2050,DATE
+49,2021,DATE
+49,annual,DATE
+49,$4 trillion,MONEY
+49,2030,DATE
+49,$1.3 trillion,MONEY
+49,2022,DATE
+49,IEA,ORG
+49,Fatih Birol,PERSON
+50,Saudi Arabia's,GPE
+50,Vision 2030,ORG
+50,50%,PERCENT
+50,$500 billion,MONEY
+50,"2,600-megawatt",QUANTITY
+50,Sudair,ORG
+50,278 million tonnes,QUANTITY
+50,annually,DATE
+50,2030,DATE
+50,Saudi,NORP
+50,Green Initiative,GPE
+50,Middle East Green Initiative,LOC
+50,50 billion,CARDINAL
+51,The Kigali Amendment,LAW
+51,the Montreal Protocol,LAW
+51,January 2019,DATE
+51,80%,PERCENT
+51,2047,DATE
+51,thousands,CARDINAL
+51,UNEP,ORG
+51,the Kigali Amendment,LAW
+51,0.5 degrees,QUANTITY
+51,2100,DATE
+52,Jordanian,NORP
+52,the Renewable Energy and Energy Efficiency Law,ORG
+52,December 2023,DATE
+52,$50 million,MONEY
+52,the Central Bank of Jordan,ORG
+53,Nature Communications,ORG
+53,February 2024,DATE
+53,Arctic,LOC
+53,first,ORDINAL
+53,September,DATE
+53,a decade earlier,DATE
+53,40 years,DATE
+53,2050,DATE
+54,CO2,PRODUCT
+54,36.8 billion tonnes,QUANTITY
+54,2023,DATE
+54,1.1%,PERCENT
+54,2022,DATE
+54,1.0%,PERCENT
+54,15.5 billion tonnes,QUANTITY
+54,1.5%,PERCENT
+54,0.5%,PERCENT
+54,India,GPE
+54,China,GPE
+54,the European Union,ORG
+54,7.4%,PERCENT
+55,"1,923",CARDINAL
+55,2023,DATE
+55,more than 2.5,CARDINAL
+55,722,CARDINAL
+55,March 2024,DATE
+55,80,CARDINAL
+55,CO2,PRODUCT
+55,20-year,DATE
+56,The British Antarctic Survey,ORG
+56,February 2024,DATE
+56,Antarctic sea,LOC
+56,9,CARDINAL
+56,the preceding 12 months,DATE
+56,2.6 million square kilometers,QUANTITY
+56,1981-2010,DATE
+56,Antarctic ice,LOC
+57,ETH Zurich,ORG
+57,Nature,WORK_OF_ART
+57,2023 summer,DATE
+57,the Northern Hemisphere,LOC
+57,The World Weather Attribution,ORG
+57,July 2023,DATE
+57,Southern Europe,LOC
+57,North Africa,GPE
+57,the Middle East,LOC
+57,approximately 2.5 degrees,QUANTITY
+57,Phoenix,GPE
+57,Arizona,GPE
+57,31 consecutive days,DATE
+57,43 degrees,QUANTITY
+58,Pakistan,GPE
+58,August,DATE
+58,September 2022,DATE
+58,one-third,CARDINAL
+58,33 million,CARDINAL
+58,over $30 billion,MONEY
+58,190%,PERCENT
+58,Karakoram,LOC
+58,Hindu Kush,PERSON
+58,The World Health Organization,ORG
+58,"1,739",CARDINAL
+58,8 million,CARDINAL
+59,the United States,GPE
+59,$92.9 billion,MONEY
+59,2023,DATE
+59,NOAA,ORG
+59,28,CARDINAL
+59,billion-dollar,MONEY
+59,Hawaii,GPE
+59,Lahaina,GPE
+59,100,CARDINAL
+60,The World Health Organization,ORG
+60,"approximately 250,000",CARDINAL
+60,between 2030,DATE
+60,2050,DATE
+60,The Lancet Countdown on Health and Climate Change,ORG
+60,68%,PERCENT
+60,between 2000 and 2022,DATE
+60,the Middle East,LOC
+60,South Asia,LOC
+61,East Africa,GPE
+61,2020-2023,DATE
+61,40 years,DATE
+61,36 million,CARDINAL
+61,Kenya,GPE
+61,Somalia,GPE
+61,Ethiopia,GPE
+61,Five,CARDINAL
+61,over 13 million,CARDINAL
+61,late 2023,DATE
+61,2.4 million,CARDINAL
+61,Somalia,GPE
+62,Amman,GPE
+62,the 2023 summer,DATE
+62,75 micrograms per cubic meter,QUANTITY
+62,12 days,DATE
+62,three,CARDINAL
+62,WHO,ORG
+62,25,CARDINAL
+62,4.2 million,CARDINAL
+62,The Ministry of Health,ORG
+63,2023,DATE
+63,the Internal Displacement Monitoring Centre,ORG
+63,26.4 million,CARDINAL
+63,The Middle East,LOC
+63,North Africa,GPE
+63,1.2 million,CARDINAL
+63,Libya,GPE
+63,Levant,GPE
+63,UNHCR,ORG
+63,Jordan,GPE
+63,Lebanon,GPE
+63,Turkey,GPE
+64,Morocco,GPE
+64,Noor-Ouarzazate,ORG
+64,one,CARDINAL
+64,580 megawatts,QUANTITY
+64,up to 7 hours,TIME
+64,$2.5 billion,MONEY
+64,Morocco,GPE
+64,CO2,PRODUCT
+64,"760,000 tonnes",QUANTITY
+64,annually,DATE
+64,Morocco,GPE
+64,52%,PERCENT
+64,2030,DATE
+64,Sahara,LOC
+64,Europe,LOC
+65,Sahara,LOC
+65,Sahel Initiative,PERSON
+65,2007,DATE
+65,100 million,CARDINAL
+65,"8,000 kilometers",QUANTITY
+65,Senegal,GPE
+65,Djibouti,GPE
+65,2024,DATE
+65,approximately 18 million,QUANTITY
+65,UNEP,ORG
+65,20,CARDINAL
+65,African,NORP
+65,$19 billion,MONEY
+65,the One Planet Summit,ORG
+65,January 2021,DATE
+66,Denmark,GPE
+66,Kalundborg Symbiosis,ORG
+66,1972,DATE
+66,Nine,CARDINAL
+66,"5,000",CARDINAL
+66,"635,000 tonnes",QUANTITY
+66,$28 million,MONEY
+66,annually,DATE
+67,Medina al-Munawwarah,GPE
+67,2023,DATE
+67,3-degree,QUANTITY
+67,2027,DATE
+67,Saudi Arabia's,GPE
+67,$2 billion,MONEY
+68,Egypt,GPE
+68,National Adaptation Plan,ORG
+68,the Nile Delta,LOC
+68,50%,PERCENT
+68,$3.5 billion,MONEY
+68,the Agricultural Research Centre,ORG
+68,Delta,ORG
+68,60%,PERCENT
+68,Egypt,GPE
+68,40%,PERCENT
+68,40 million,CARDINAL
+69,Middle Eastern,NORP
+69,3 to 8 degrees Celsius,QUANTITY
+69,Amman,GPE
+69,Riyadh,GPE
+69,Baghdad,GPE
+70,UNEP,ORG
+70,Emissions Gap Report,ORG
+70,2023,DATE
+70,2.5,CARDINAL
+70,2.9 degrees,QUANTITY
+70,2100,DATE
+70,2.0 degrees,QUANTITY
+70,the Paris Agreement,EVENT
+70,42%,PERCENT
+70,2030,DATE
+70,57%,PERCENT
+70,2035,DATE
+70,2019,DATE
+71,Jordan,GPE
+71,Israel,GPE
+71,the Palestinian Authority,ORG
+71,300 million cubic meters,QUANTITY
+71,Dead Sea,LOC
+71,$10 billion,MONEY
+71,800 megawatts,QUANTITY
+71,400-meter,QUANTITY
+71,the Red Sea,LOC
+71,2024,DATE
+71,World Bank,ORG
+72,The Lancet Planetary Health,ORG
+72,35 degrees,QUANTITY
+72,12%,PERCENT
+72,the Middle East,LOC
+72,South Asia,LOC
+72,$2.4 trillion,MONEY
+72,annually,DATE
+72,2030,DATE
+72,Jordan,PERSON
+72,40%,PERCENT
+72,months,DATE
+73,Antarctic,ORG
+73,26.0 million square kilometers,QUANTITY
+73,"September 21, 2023",DATE
+73,12th,ORDINAL
+73,1979,DATE
+73,the Montreal Protocol,ORG
+73,approximately 2066,DATE
+73,Antarctica,LOC
+73,NOAA,ORG
+73,NASA,ORG
+74,Mediterranean,LOC
+74,5-15%,PERCENT
+74,2050,DATE
+74,Jordan,GPE
+74,Al Tafila,PERSON
+74,38,CARDINAL
+74,117 megawatts,QUANTITY
+74,"approximately 80,000",CARDINAL
+74,Jordanian,NORP
+74,annually,DATE
+75,The Intergovernmental Panel on Climate Change Special Report,ORG
+75,90%,PERCENT
+75,1970,DATE
+75,Marine,ORG
+75,1982,DATE
+75,20 to 50,CARDINAL
+75,2 degrees,QUANTITY
+76,October 2023,DATE
+76,the African Group of Negotiators,ORG
+76,$1.3 trillion,MONEY
+76,annual,DATE
+76,2030,DATE
+76,approximately $100 billion,MONEY
+76,Africa,LOC
+76,only 3.8%,PERCENT
+76,$50 billion,MONEY
+76,100,MONEY
+76,2030,DATE
+77,Jordan,GPE
+77,Azraq,ORG
+77,"approximately 43,000",CARDINAL
+77,Syrian,NORP
+77,first,ORDINAL
+77,2017,DATE
+77,12.9-megawatt,QUANTITY
+77,UNHCR,ORG
+77,IKEA Foundation,ORG
+77,$5.5 million,MONEY
+77,annually,DATE
+77,14 hours,TIME
+77,only 8 hours,TIME
+78,The United Nations Environment Programme,ORG
+78,2023,DATE
+78,Global Methane Assessment,WORK_OF_ART
+78,45%,PERCENT
+78,2030,DATE
+78,three,CARDINAL
+78,UNEP,ORG
+78,0.3 degrees,QUANTITY
+78,mid-century,DATE
+79,The International Maritime Organization,ORG
+79,July 2023,DATE
+79,2050,DATE
+79,50%,PERCENT
+79,approximately 3%,PERCENT
+79,20%,PERCENT
+79,2030,DATE
+79,70%,PERCENT
+79,2040,DATE
+79,2008,DATE
+80,Nature Food,ORG
+80,approximately 34%,PERCENT
+80,14.5%,PERCENT
+80,up to 70%,PERCENT
+81,The World Resources Institute,ORG
+81,22.8 million,CARDINAL
+81,2023,DATE
+81,every 5 seconds,TIME
+81,3.7 million,CARDINAL
+81,Brazil,GPE
+81,the Democratic Republic of Congo,GPE
+81,Bolivia,GPE
+82,Jordan,GPE
+82,Ministry of Water and Irrigation,ORG
+82,the National Water Strategy,ORG
+82,2023-2040,DATE
+82,25%,PERCENT
+82,40%,PERCENT
+82,400 million cubic meters,QUANTITY
+82,annually,DATE
+82,the World Bank,ORG
+82,USAID,ORG
+82,German,NORP
+82,KfW,ORG
+82,$1.8 billion,MONEY
+83,"over 12,500",CARDINAL
+83,1 billion,CARDINAL
+83,32%,PERCENT
+83,2030,DATE
+83,approximately 70%,PERCENT
+84,the Middle East,LOC
+84,winter,DATE
+84,10-20%,PERCENT
+84,1960,DATE
+84,Earth,LOC
+84,the Eastern Mediterranean,LOC
+84,3.5,CARDINAL
+84,1900,DATE
+84,20%,PERCENT
+84,2050,DATE
+85,The Asian Development Bank,ORG
+85,$100 billion,MONEY
+85,2019-2030,DATE
+85,South,LOC
+85,Southeast Asia,LOC
+85,$250 million,MONEY
+85,Pakistan,GPE
+85,$180 million,MONEY
+85,India,GPE
+86,the Tibetan Plateau,LOC
+86,1.5 million square kilometers,QUANTITY
+86,Qinghai,GPE
+86,2006,DATE
+86,0.5 degrees Celsius,QUANTITY
+86,1980,DATE
+86,40%,PERCENT
+86,2100,DATE
+87,The European Investment Bank,ORG
+87,36 billion,CARDINAL
+87,2023,DATE
+87,58%,PERCENT
+87,4.5 billion,MONEY
+87,the North Sea,LOC
+87,2 billion,MONEY
+87,Poland,GPE
+87,500 million,CARDINAL
+87,Spain,GPE
+87,1 trillion,QUANTITY
+87,2030,DATE
+88,the Dead Sea,LOC
+88,60%,PERCENT
+88,1990,DATE
+88,the University of Jordan,ORG
+88,the Helmholtz Centre for Environmental Research,ORG
+88,The Dead Sea's,LOC
+88,31.5%,PERCENT
+88,34.2%,PERCENT
+88,three decades,DATE
+89,Indonesia,GPE
+89,"600,000",CARDINAL
+89,2025,DATE
+89,3,CARDINAL
+89,5,CARDINAL
+89,2024,DATE
+89,"130,000",CARDINAL
+89,FAO,ORG
+89,the Asian Development Bank,ORG
+90,The Global Commission on Adaptation,ORG
+90,$1.8 trillion,MONEY
+90,between 2020 and 2030,DATE
+90,five,CARDINAL
+90,$7.1 trillion,MONEY
+90,Ban Ki-moon,PERSON
+90,Bill Gates,PERSON
+91,the Alfred Wegener Institute,ORG
+91,Nature Climate Change,ORG
+91,Antarctic,LOC
+91,between 2012 and 2022,DATE
+91,the previous decade,DATE
+91,the Doomsday Glacier,PERSON
+91,2 kilometers,QUANTITY
+91,65 centimeters,QUANTITY
+91,West Antarctic Ice Sheet,LOC
+92,The Jordan River,LOC
+92,1.3 billion cubic meters,QUANTITY
+92,annually,DATE
+92,less than 100 million cubic meters,MONEY
+92,93%,PERCENT
+92,Israel,GPE
+92,Jordan,GPE
+92,Syria,GPE
+92,Friends of the Earth Middle East,ORG
+93,Kenya,GPE
+93,Africa,LOC
+93,Olkaria,GPE
+93,the Great Rift Valley,FAC
+93,863 megawatts,QUANTITY
+93,45%,PERCENT
+93,95%,PERCENT
+93,Kenya,GPE
+93,"5,000 megawatts",QUANTITY
+93,2030,DATE
+93,the African Union,ORG
+93,the Japan International Cooperation Agency,ORG
+94,IPCC,ORG
+94,Working Group III,ORG
+94,21%,PERCENT
+94,zero,CARDINAL
+94,2030,DATE
+94,2-3%,PERCENT
+94,75-90%,PERCENT
+95,December 2023,DATE
+95,the United Nations,ORG
+95,2025,DATE
+95,the International Year of Glaciers,EVENT
+95,Over 200 million,CARDINAL
+95,Hindu,NORP
+95,Kush Himalayan,PERSON
+95,ten,CARDINAL
+95,Asia,LOC
+96,Red Sea,LOC
+96,Science Advances,ORG
+96,the Gulf of Aqaba,FAC
+96,4-5 degrees,QUANTITY
+96,Jordan,GPE
+96,Saudi Arabia,GPE
+96,Red Sea,LOC
+97,The World Glacier Monitoring Service,ORG
+97,over 1 meter,QUANTITY
+97,2023,DATE
+97,Swiss,NORP
+97,10%,PERCENT
+97,the past two years,DATE
+97,The Aletsch Glacier,PERSON
+97,Alps,LOC
+97,3 kilometers,QUANTITY
+97,1900,DATE
+97,80%,PERCENT
+97,2100,CARDINAL
+98,the Jordan Valley,LOC
+98,15-30%,PERCENT
+98,40%,PERCENT
+98,FAO,ORG
+98,the Jordanian Ministry of Agriculture,ORG
+98,"10,000",CARDINAL
+98,2026,DATE
+99,the International Court of Justice,ORG
+99,March 2024,DATE
+99,Vanuatu,PERSON
+99,over 130,CARDINAL
+99,"Over 2,300",CARDINAL
+99,65,CARDINAL
+100,up to 90%,PERCENT
+100,Jordan,GPE
+100,20-megawatt,QUANTITY
+100,the King Talal Dam reservoir,ORG
+100,8 million cubic meters,QUANTITY
+101,The Global Adaptation Finance Tracker,ORG
+101,only 7%,PERCENT
+101,The Climate Justice Alliance,ORG
+101,Bangladesh,GPE
+101,Kenya,GPE
+101,Pacific Island,LOC
+102,the King Abdullah University of Science and Technology,ORG
+102,Saudi Arabia,GPE
+102,CRISPR,PERSON
+102,Tabuk,LOC
+102,85%,PERCENT
+102,three,CARDINAL
+102,the Middle East,LOC
+103,The Global Biodiversity Framework Monitor,ORG
+103,37%,PERCENT
+103,The Mediterranean Sea,LOC
+103,41%,PERCENT
+103,1970,DATE
+104,Jordan,PERSON
+104,the European Space Agency,ORG
+104,45,CARDINAL
+104,3,CARDINAL
+104,the Jordan Valley,LOC
+104,$12 million,MONEY
+104,March 2024,DATE
+104,"15,000",CARDINAL
+104,an estimated 22%,PERCENT
+104,the 2024 winter season,DATE
+105,45 million tonnes,QUANTITY
+105,2024,DATE
+105,the Global CCS Institute,ORG
+105,Gorgon,ORG
+105,Western Australia,LOC
+105,4 million tonnes,QUANTITY
+105,annually,DATE
+105,CCS,GPE
+106,OECD,ORG
+106,$1.3 trillion,MONEY
+106,2022,DATE
+106,2021,DATE
+106,IMF,ORG
+106,$7 trillion,MONEY
+106,7.1%,PERCENT
+107,threatens 40%,PERCENT
+107,Earth,LOC
+107,2 billion,CARDINAL
+107,12 million,CARDINAL
+107,annually,DATE
+107,$490 billion,MONEY
+107,The Sahara Desert,LOC
+107,10%,PERCENT
+107,1920,DATE
+107,Sahel,PERSON
+107,approximately 48 kilometers,QUANTITY
+108,$2.2 trillion,MONEY
+108,the end of 2023,DATE
+108,annual,DATE
+108,$575 billion,MONEY
+108,The European Union,ORG
+108,China,GPE
+108,the United States,GPE
+108,Jordan,PERSON
+108,first,ORDINAL
+108,2023,DATE
+108,$250 million,MONEY
+109,73,CARDINAL
+109,1 degree,QUANTITY
+109,3-5%,PERCENT
+110,The Global Heat Health Information Network,ORG
+110,2024 heatwave season,DATE
+110,El Nino,ORG
+110,the Northern Hemisphere,LOC
+110,the Middle East,LOC
+110,South Asia,LOC
+110,hours,TIME
+110,Amman,GPE
+110,Riyadh,GPE
+110,Baghdad,GPE
+111,up to 10%,PERCENT
+111,2050,DATE
+111,The Red Sea's,LOC
+111,Saudi Arabia,GPE
+111,500-megawatt,QUANTITY
+111,Neom,GPE
+111,Mediterranean,LOC
+111,Spain,GPE
+111,Italy,GPE
+111,Greece,GPE
+112,The Global Stocktake at COP28,WORK_OF_ART
+112,first,ORDINAL
+112,the Paris Agreement,EVENT
+112,2.4-2.6 degrees,QUANTITY
+112,2100,DATE
+112,non-CO2,NORP
+113,AI,GPE
+113,30-50%,PERCENT
+113,the Jordan Valley,LOC
+113,200,CARDINAL
+113,IoT,ORG
+113,35%,PERCENT
+113,GIZ,ORG
+113,the Jordanian Ministry of Agriculture,ORG
+114,The International Renewable Energy Agency,ORG
+114,0.049,MONEY
+114,2023,DATE
+114,89%,PERCENT
+114,2010,DATE
+114,0.033,MONEY
+114,80%,PERCENT
+114,The Middle East,LOC
+114,North Africa,GPE
+115,the Gulf of Aqaba,FAC
+115,23,CARDINAL
+115,Red Sea,LOC
+115,the University of Jordan,ORG
+115,the Aqaba Marine Science Station,ORG
+115,Indo-Pacific,ORG
+115,Jordanian,NORP
+115,Mediterranean,LOC
+116,NASA,ORG
+116,ESA,ORG
+116,GRACE-FO,ORG
+116,Sentinel,ORG
+116,the Middle East,LOC
+116,Arabian,NORP
+116,7.8 cubic kilometers,QUANTITY
+116,Jordan,GPE
+116,Saudi Arabia,GPE
+116,Iraq,GPE
+116,50 years,DATE
+117,The International Labour Organization,ORG
+117,80 million,CARDINAL
+117,2030,DATE
+117,the Middle East,LOC
+117,summer hours,TIME
+117,Qatar,GPE
+117,UAE,GPE
+117,Saudi Arabia,GPE
+117,Jordan,GPE
+117,first,ORDINAL
+117,June 2024,DATE
+118,African,NORP
+118,60%,PERCENT
+118,only 1.3%,PERCENT
+118,The African Union's Agenda,ORG
+118,2063,DATE
+118,"500-5,000",CARDINAL
+118,Africa,LOC
+118,50%,PERCENT
+118,2018,DATE
+119,Jordanian,NORP
+119,The Royal Scientific Society,ORG
+119,rainwater harvesting,PERSON
+119,Amman,GPE
+119,10 million cubic meters,QUANTITY
+119,annually,DATE
+119,"3,000",CARDINAL
+119,Jordan,GPE
+119,4 years,DATE
+120,The Coral Triangle Initiative,ORG
+120,six,CARDINAL
+120,Southeast Asian,NORP
+120,40 million,CARDINAL
+120,marine habitat,ORG
+120,2009,DATE
+120,76%,PERCENT
+120,120 million,CARDINAL
+120,annual,DATE
+120,2040,DATE
+121,12%,PERCENT
+121,2050,DATE
+121,the Hydrogen Council,ORG
+121,The Middle East's,LOC
+121,NEOM,ORG
+121,Saudi Arabia,GPE
+121,4,CARDINAL
+121,600 tonnes,QUANTITY
+121,Europe,LOC
+121,Asia,LOC
+122,The United Nations Industrial Development Organization,ORG
+122,28%,PERCENT
+122,2030,DATE
+122,6 million,CARDINAL
+122,Jordan,PERSON
+122,first,ORDINAL
+122,Hussein Bin Talal,PERSON
+122,12,CARDINAL
+123,India,GPE
+123,National Solar Mission,ORG
+123,70,CARDINAL
+123,2024,DATE
+123,280,CARDINAL
+123,2030,DATE
+123,The Bhadla Solar Park,ORG
+123,Rajasthan,GPE
+123,"14,000 acres",QUANTITY
+123,"2,245 megawatts",QUANTITY
+123,India,GPE
+123,0.038,MONEY
+124,only 6,CARDINAL
+124,40,CARDINAL
+124,Paris Agreement,FAC
+124,the United States,GPE
+124,China,GPE
+124,Russia,GPE
+124,India,GPE
+124,1.5-degree,QUANTITY
+124,G20,ORG
+125,The Global Methane Pledge,WORK_OF_ART
+125,Glasgow,GPE
+125,over 150,CARDINAL
+125,30%,PERCENT
+125,2020,DATE
+125,2030,DATE
+125,0.2 degrees Celsius,QUANTITY
+125,2050,DATE
+126,The World Economic Forum's,ORG
+126,Global Risks Report,ORG
+126,2024,DATE
+126,two,CARDINAL
+126,10-year,DATE
+127,the European Space Agency's,ORG
+127,the Jordan Valley,LOC
+127,18%,PERCENT
+127,between 2015 and 2023,DATE
+128,The Blue Carbon Initiative,ORG
+128,up to 10,CARDINAL
+128,The Gulf of Aqaba's,FAC
+128,approximately 400 hectares,QUANTITY
+128,Jordanian,NORP
+128,"an estimated 1,800",CARDINAL
+128,annually,DATE
+129,The Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services,ORG
+129,1 million,CARDINAL
+129,17 kilometers,QUANTITY
+129,11 meters,QUANTITY
+129,"100 to 1,000",CARDINAL
+130,Middle Eastern,NORP
+130,summer,DATE
+130,60-80%,PERCENT
+130,over 30%,PERCENT
+130,Dubai,GPE
+130,Sustainable City,GPE
+130,40%,PERCENT
+131,The Global Landscape of Climate Finance,WORK_OF_ART
+131,2023,DATE
+131,the Climate Policy Initiative,ORG
+131,$1.27 trillion,MONEY
+131,2021-2022,DATE
+131,63%,PERCENT
+131,$8.1 trillion,MONEY
+131,annually,DATE
+131,2030,DATE
+131,1.5 degrees,QUANTITY
+131,94%,PERCENT
+131,only 6%,PERCENT
+132,The European Union,ORG
+132,2025,DATE
+133,Pacific,LOC
